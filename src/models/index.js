@@ -1,0 +1,15 @@
+module.exports = {
+  User: require('./User'),
+  PersonalAccessToken: require('./PersonalAccessToken'),
+  Company: require('./Company'),
+  Job: require('./Job'),
+  LikeJob: require('./LikeJob'),
+  Rating: require('./Rating'),
+  Otp: require('./Otp'),
+  Contact: require('./Contact'),
+  Country: require('./Country'),
+  EmployeeKeyword: require('./EmployeeKeyword'),
+  EmployerKeyword: require('./EmployerKeyword'),
+  Admin: require('./Admin'),
+  Category: require('./Category'),
+};
