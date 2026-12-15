@@ -24,7 +24,7 @@ async function runNewJobNotificationTask() {
   if (tokens.length === 0) {
     return { sent: 0, jobsChecked: jobs.length };
   }
-
+// job count
   for (const job of jobs) {
     await sendPushNotification({
       tokens,
